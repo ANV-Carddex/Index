@@ -109,7 +109,7 @@ main{max-width:1280px; margin:0 auto; padding:18px 28px 60px}
 .dir-idx .delta{font-size:10.5px; font-weight:800; margin-top:2px; letter-spacing:.2px}
 .dir-idx .ring{margin-bottom:3px}
 .dir-idx .pct{font-size:16px !important}
-@media(max-width:700px){.dir-grid{grid-template-columns:1fr 1fr}.dir-idx{grid-column:span 2; grid-row:auto; flex-direction:row; gap:14px; justify-content:flex-start; text-align:left}}
+@media(max-width:700px){.dir-grid{grid-template-columns:1fr 1fr}.dir-idx{grid-column:span 2; grid-row:auto; display:grid; grid-template-columns:76px 1fr; grid-auto-rows:auto; column-gap:14px; row-gap:2px; align-items:center; padding:12px 14px; text-align:left}.dir-idx .ring{grid-row:1/span 4; justify-self:start}.dir-idx .t,.dir-idx .num,.dir-idx .meta,.dir-idx .delta{grid-column:2; justify-self:start; margin-top:0}}
 .disc{display:flex; flex-direction:column; gap:4px}
 .disc .row{display:flex; justify-content:space-between; align-items:baseline; font-size:12px; font-weight:600; color:var(--ink)}
 .disc .row span:last-child{color:var(--muted); font-variant-numeric:tabular-nums}
@@ -292,7 +292,7 @@ main{max-width:1280px; margin:0 auto; padding:18px 28px 60px}
       </div>
       <div>
         <h1>Индекс упаковки</h1>
-        <small>CARDDEX · готовность продуктов к выходу на рынок</small>
+        <small>CARDDEX · готовность продуктов к выходу на рынок · v29.12</small>
       </div>
     </div>
     <div class="search" id="searchBox">
